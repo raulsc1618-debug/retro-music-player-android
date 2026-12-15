@@ -8,6 +8,15 @@ android {
     namespace = "com.raulsc1618.radioretro"
     compileSdk = 35
 
+    compileOptions {
+        sourceCompatibility = JavaVersion.VERSION_17
+        targetCompatibility = JavaVersion.VERSION_17
+    }
+
+    kotlinOptions {
+        jvmTarget = "17"
+    }
+
     defaultConfig {
         applicationId = "com.raulsc1618.radioretro"
         minSdk = 24
